@@ -1,0 +1,117 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+.container {
+    text-align: center;
+}
+
+#counter-value {
+    font-size: 3rem;
+    margin: 20px 0;
+    color: #333;
+}
+
+.buttons {
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+    background-color: #ae4a10;
+}
+button:active {
+    transform: scale(0.95);
+}
+#increment-button {
+    background-color: #4caf50;
+    color: white;
+}
+#decrement-button {
+    background-color: #f44336;
+    color: white;
+}
+#reset-button {
+    background-color: #2196f3;
+    color: white;
+}
+#increment-button:hover {
+    background-color: #45a049;
+}
+#decrement-button:hover {
+    background-color: #d32f2f;
+}
+#reset-button:hover {
+    background-color: #1976d2;
+}
+#increment-button:active {
+    background-color: #388e3c;
+}
+#decrement-button:active {
+    background-color: #c62828;
+}
+#reset-button:active {
+    background-color: #1565c0;
+}
+@media (max-width: 600px) {
+    h1 {
+        font-size: 2rem;
+    }
+    #counter-value {
+        font-size: 2.5rem;
+    }
+    button {
+        font-size: 1rem;
+        padding: 8px 16px;
+    }
+    .buttons {
+        flex-direction: column;
+        gap: 10px;
+    }
+    #increment-button, #decrement-button, #reset-button {
+        width: 100%;
+    }
+}
+@media (max-width: 400px) {
+    h1 {
+        font-size: 1.5rem;
+    }
+    #counter-value {
+        font-size: 2rem;
+    }
+    button {
+        font-size: 0.9rem;
+        padding: 6px 12px;
+    }
+    .buttons {
+        flex-direction: column;
+        gap: 5px;
+    }
+    #increment-button, #decrement-button, #reset-button {
+        width: 100%;
+    }
+}
